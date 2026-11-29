@@ -37,7 +37,7 @@ Gerekli kütüphaneler .NET Framework ile birlikte gelir.
 ## Kod düzeni ve veri saklama
 
 Not sınıfı başlık, içerik ve tarih bilgilerini tutar.
-Form1 içinde List<Not> kullanılır.
+Form1 içinde `List<Not>` kullanılır.
 NotDeposu sınıfı XML okuma ve yazma işlemlerini yönetir.
 
 Notlar şu dosyada saklanır.
